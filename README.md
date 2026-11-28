@@ -2,7 +2,7 @@
 
 ## Project Engineer
 
-Surafel Gashaw (Leo Vance Hendrix)
+Surafel Gashaw (Leo Xandroveth)
 
 ## What this project is
 
